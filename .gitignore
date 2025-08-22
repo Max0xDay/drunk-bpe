@@ -1,0 +1,10 @@
+# Compiled binaries
+bpe_final
+benchmark
+bit_analysis
+
+# Object files
+*.o
+
+# Build artifacts
+gmon.out
